@@ -1,1 +1,1 @@
-function validate() { ... }
+def f(a){...}
